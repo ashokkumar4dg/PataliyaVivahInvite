@@ -16,8 +16,8 @@ export function Stage3Rsvp({ guestName }: Stage3RsvpProps) {
   const [attending, setAttending] = useState<'हाँ' | 'संभवतः' | 'नहीं'>('हाँ');
   const [adults, setAdults] = useState(2);
   const [children, setChildren] = useState(0);
+  const [arrivalDate, setArrivalDate] = useState('2026-12-11');
   const [arrivalTime, setArrivalTime] = useState('18:00');
-  const [departureTime, setDepartureTime] = useState('22:00');
   const [selectedEvents, setSelectedEvents] = useState<string[]>(['baraat', 'hastmilap']);
   const [message, setMessage] = useState('');
   const [botcheck, setBotcheck] = useState(false);
@@ -61,8 +61,8 @@ export function Stage3Rsvp({ guestName }: Stage3RsvpProps) {
       उपस्थिति: attending,
       वयस्क: adults,
       बच्चे: children,
+      आगमन_तारीख: arrivalDate,
       आगमन_समय: arrivalTime,
-      प्रस्थान_समय: departureTime,
       कार्यक्रम: selectedEvents.join(', ') || 'कोई नहीं',
       संदेश: message.trim() || '-',
       आमंत्रित_नाम: guestName || '-',
@@ -226,23 +226,23 @@ export function Stage3Rsvp({ guestName }: Stage3RsvpProps) {
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="mb-1 block font-hi-body text-sm text-gold-light">
-                    {content.rsvp.arrivalLabel}
+                    आगमन की तारीख
                   </label>
                   <input
-                    type="time"
-                    value={arrivalTime}
-                    onChange={(e) => setArrivalTime(e.target.value)}
+                    type="date"
+                    value={arrivalDate}
+                    onChange={(e) => setArrivalDate(e.target.value)}
                     className="w-full rounded-md border border-gold/70 bg-ivory px-2.5 py-2 text-sm text-maroon min-h-[44px]"
                   />
                 </div>
                 <div>
                   <label className="mb-1 block font-hi-body text-sm text-gold-light">
-                    {content.rsvp.departureLabel}
+                    आगमन का समय
                   </label>
                   <input
                     type="time"
-                    value={departureTime}
-                    onChange={(e) => setDepartureTime(e.target.value)}
+                    value={arrivalTime}
+                    onChange={(e) => setArrivalTime(e.target.value)}
                     className="w-full rounded-md border border-gold/70 bg-ivory px-2.5 py-2 text-sm text-maroon min-h-[44px]"
                   />
                 </div>
