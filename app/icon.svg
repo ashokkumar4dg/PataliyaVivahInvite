@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#6B1D2A"/>
+  <!-- Coconut -->
+  <ellipse cx="32" cy="20" rx="7" ry="8" fill="#8B5A2B" stroke="#B8913F" stroke-width="1.5"/>
+  <!-- Mango leaves -->
+  <path d="M25 22 Q15 16 14 24 Q20 26 25 24 Z" fill="#1F5C5A"/>
+  <path d="M39 22 Q49 16 50 24 Q44 26 39 24 Z" fill="#1F5C5A"/>
+  <!-- Kalash pot -->
+  <path d="M24 26 L40 26 L44 38 Q44 50 32 52 Q20 50 20 38 Z" fill="#D98A2B" stroke="#B8913F" stroke-width="2"/>
+  <rect x="22" y="24" width="20" height="4" rx="2" fill="#B8913F"/>
+  <!-- Swastik / sacred dot -->
+  <circle cx="32" cy="39" r="3" fill="#FAF3E3"/>
+</svg>
