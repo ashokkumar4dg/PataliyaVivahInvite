@@ -81,6 +81,7 @@ function CoupleCard({
           <img
             src={imageSrc}
             alt={alt}
+            decoding="async"
             className={`h-full w-full object-contain object-bottom drop-shadow-md ${
               mirror ? '-scale-x-100' : ''
             }`}

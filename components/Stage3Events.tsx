@@ -131,7 +131,12 @@ export function Stage3Events() {
                         isFlipped ? 'rotate-y-180 min-h-[164px]' : 'min-h-[116px]'
                       }`}
                     >
-                      <div className="backface-hidden flex min-h-[116px] items-center gap-4 rounded-lg border border-gold bg-ivory p-4 shadow-royal">
+                      <div
+                        className={`backface-hidden flex min-h-[116px] items-center gap-4 rounded-lg border border-gold bg-ivory p-4 shadow-royal transition-opacity duration-300 ${
+                          isFlipped ? 'opacity-0 pointer-events-none' : 'opacity-100'
+                        }`}
+                        style={{ transform: 'rotateY(0deg)' }}
+                      >
                         <div className="shrink-0">
                           <EventIcon icon={ev.icon} />
                         </div>
@@ -146,7 +151,11 @@ export function Stage3Events() {
                         </div>
                       </div>
 
-                      <div className="backface-hidden rotate-y-180 absolute inset-0 flex flex-col justify-between rounded-lg border border-gold bg-rose-sand/40 p-4 shadow-royal">
+                      <div
+                        className={`backface-hidden rotate-y-180 absolute inset-0 flex flex-col justify-between rounded-lg border border-gold bg-[#F4E3D7] p-4 shadow-royal transition-opacity duration-300 ${
+                          isFlipped ? 'opacity-100' : 'opacity-0 pointer-events-none'
+                        }`}
+                      >
                         <div>
                           <p className="font-hi-heading text-sm text-gold">
                             {content.events.dressCodeLabel}

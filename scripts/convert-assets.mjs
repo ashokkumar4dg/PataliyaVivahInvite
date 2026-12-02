@@ -7,8 +7,8 @@ const PUBLIC_DIR = path.resolve(process.cwd(), 'public', 'assets');
 
 const mappings = [
   // Couple
-  { src: 'couple/couple1.png', dest: 'couple/couple1.webp', maxWidth: 900, maxKB: 145 },
-  { src: 'couple/couple2.png', dest: 'couple/couple2.webp', maxWidth: 900, maxKB: 145 },
+  { src: 'couple/couple1.png', dest: 'couple/couple1.webp', maxWidth: 600, maxKB: 75 },
+  { src: 'couple/couple2.png', dest: 'couple/couple2.webp', maxWidth: 600, maxKB: 75 },
   // Icons
   { src: 'icons/Ornate Rajasthani Ganesha on Throne-1.png', dest: 'icons/ganesha.webp', maxWidth: 320, maxKB: 80 },
   { src: 'icons/Ornate Rajasthani Kalash with Coconut and Leaves-2.png', dest: 'icons/kalash.webp', maxWidth: 320, maxKB: 80 },
