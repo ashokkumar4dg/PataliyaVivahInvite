@@ -1,0 +1,211 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ivory: #FAF3E3;
+  --maroon: #6B1D2A;
+  --gold: #B8913F;
+  --teal: #1F5C5A;
+  --rose-sand: #E8C9B8;
+  --saffron: #D98A2B;
+}
+
+html,
+body {
+  background-color: #FAF3E3;
+  color: #2D181B;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mobile-first phone column on desktop */
+.phone-frame {
+  width: 100%;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+  min-height: 100dvh;
+  background-color: #FAF3E3;
+  position: relative;
+  box-shadow: 0 0 40px rgba(77, 18, 28, 0.14);
+}
+
+.desktop-backdrop {
+  background-color: #3D1018;
+  background-image: url('/assets/patterns/backdrop-ornate.webp');
+  background-size: 420px;
+  background-repeat: repeat;
+}
+
+.pattern-ivory {
+  background-color: #FAF3E3;
+  background-image: url('/assets/patterns/jaali-ivory.webp');
+  background-size: 320px;
+  background-repeat: repeat;
+}
+
+.pattern-maroon {
+  background-color: #6B1D2A;
+  background-image: url('/assets/patterns/jaali-maroon.webp');
+  background-size: 320px;
+  background-repeat: repeat;
+}
+
+.btn-royal {
+  border: 1px solid #B8913F;
+  border-radius: 7px;
+  min-height: 48px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 6px 16px rgba(107, 29, 42, 0.12);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-royal:active {
+  transform: scale(0.98);
+}
+
+/* Devanagari comfortable line-height */
+.lang-hi {
+  line-height: 1.75;
+}
+
+/* Safe area insets for iPhone */
+.safe-top {
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+/* 3D card flip utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 26s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 28s linear infinite;
+}
+
+.marquee-paused:hover .animate-marquee-left,
+.marquee-paused:hover .animate-marquee-right,
+.marquee-paused:active .animate-marquee-left,
+.marquee-paused:active .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .couple-glow-pulse,
+  .couple-breathe,
+  .gold-dust {
+    animation: none !important;
+  }
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    opacity: 0.22;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.34;
+    transform: scale(1.04);
+  }
+}
+
+.couple-glow-pulse {
+  animation: glow-pulse 4.5s ease-in-out infinite;
+}
+
+@keyframes couple-breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.015);
+  }
+}
+
+.couple-breathe {
+  animation: couple-breathe 5s ease-in-out infinite;
+}
+
+@keyframes couple-tap-sway {
+  0% { transform: rotate(0deg); }
+  30% { transform: rotate(-1.5deg); }
+  70% { transform: rotate(1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.couple-tap-active {
+  animation: couple-tap-sway 400ms ease-in-out 1;
+}
+
+@keyframes dust-rise {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-90px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.gold-dust {
+  animation: dust-rise 6s linear infinite;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
